@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "openai-docs": {
+      "serverUrl": "https://developers.openai.com/mcp",
+      "tools": {
+        "search_openai_docs": {
+          "eager": true
+        },
+        "fetch_openai_doc": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

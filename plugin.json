@@ -1,0 +1,18 @@
+{
+  "name": "openai-agents-sdk",
+  "displayName": "OpenAI Agents SDK",
+  "version": "1.0.0",
+  "description": "Design, implement, test, and deploy Python and TypeScript AI agents with the OpenAI Agents SDK — covering multi-agent handoffs, sandbox agents, MCP, skills, sessions, guardrails, Realtime/voice, tracing, and live OpenAI Docs MCP.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Cyril Belin",
+    "url": "https://github.com/cyril-belin"
+  },
+  "homepage": "https://github.com/cyril-belin/antigravity-openai-agents-sdk",
+  "repository": "https://github.com/cyril-belin/antigravity-openai-agents-sdk",
+  "suggestedPrompts": [
+    "Build a multi-agent triage workflow with handoffs and guardrails in Python or TypeScript",
+    "Create a SandboxAgent with lazy Agent Skills, persistent memory, and deterministic offline tests",
+    "Connect an OpenAI Agents SDK agent to a Streamable HTTP MCP server and track token costs"
+  ]
+}
